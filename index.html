@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>웹 앱 배포 가이드</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f5f5f4; /* Stone 계열 배경 */
+            color: #44403c; /* Stone 계열 텍스트 */
+        }
+        .container {
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="p-6 md:p-12 lg:p-20">
+    <div class="container max-w-4xl mx-auto bg-white rounded-2xl shadow-xl p-8 md:p-12">
+        <header class="text-center mb-10">
+            <h1 class="text-3xl md:text-5xl font-bold text-sky-600 mb-2">웹 앱 배포 가이드 🚀</h1>
+            <p class="text-lg md:text-xl text-gray-600">제미나이 캔버스에서 만든 웹 앱을 GitHub Pages로 배포해 보세요! ✨</p>
+        </header>
+
+        <!-- 요약 카드 섹션 -->
+        <div class="mb-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-gray-50 p-6 rounded-2xl shadow-md text-center">
+                <div class="text-4xl font-bold text-sky-600 mb-2">1.</div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">파일 저장하기 📁</h3>
+                <p class="text-sm text-gray-600">캔버스 코드 복사 및 파일 저장</p>
+            </div>
+            <div class="bg-gray-50 p-6 rounded-2xl shadow-md text-center">
+                <div class="text-4xl font-bold text-sky-600 mb-2">2.</div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">GitHub 저장소 만들기 📦</h3>
+                <p class="text-sm text-gray-600">새로운 공개 저장소 생성</p>
+            </div>
+            <div class="bg-gray-50 p-6 rounded-2xl shadow-md text-center">
+                <div class="text-4xl font-bold text-sky-600 mb-2">3.</div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">GitHub Pages로 배포하기 🚀</h3>
+                <p class="text-sm text-gray-600">파일 업로드 및 Pages 활성화</p>
+            </div>
+        </div>
+
+        <hr class="border-gray-300 my-10">
+
+        <section class="mb-10">
+            <h2 class="text-2xl md:text-3xl font-semibold text-sky-700 mb-4">1. 파일 저장하기 📄</h2>
+            <p class="text-gray-600 mb-4 leading-relaxed">
+                먼저, 현재 보고 계신 이 코드를 컴퓨터에 HTML 파일로 저장해야 합니다.
+            </p>
+            <ol class="list-decimal list-inside space-y-3 pl-4 text-gray-700">
+                <li>
+                    <strong class="font-medium text-gray-800">코드 복사:</strong> 오른쪽 Canvas 화면의 코드 전체를 복사하세요 (<kbd>Ctrl</kbd> + <kbd>A</kbd>, <kbd>Ctrl</kbd> + <kbd>C</kbd>).
+                </li>
+                <li>
+                    <strong class="font-medium text-gray-800">새 파일 만들기:</strong> 메모장(Windows)이나 텍스트 편집기(Mac) 같은 간단한 편집기를 열어 새로운 파일을 만드세요.
+                </li>
+                <li>
+                    <strong class="font-medium text-gray-800">코드 붙여넣기:</strong> 복사한 코드를 새 파일에 그대로 붙여넣으세요.
+                </li>
+                <li>
+                    <strong class="font-medium text-gray-800">파일 저장:</strong> 파일을 저장할 때 파일 이름을 반드시 <code class="bg-gray-200 text-sm p-1 rounded">index.html</code>로 입력하고, 파일 형식은 <strong class="font-medium text-red-500">'모든 파일'</strong>로 설정해야 합니다.
+                </li>
+            </ol>
+        </section>
+
+        <hr class="border-gray-300 my-10">
+
+        <section class="mb-10">
+            <h2 class="text-2xl md:text-3xl font-semibold text-sky-700 mb-4">2. GitHub 저장소 만들기 🔗</h2>
+            <p class="text-gray-600 mb-4 leading-relaxed">
+                저장한 파일을 온라인에 올리기 위해 GitHub에 새로운 공간을 만듭니다.
+            </p>
+            <ol class="list-decimal list-inside space-y-3 pl-4 text-gray-700">
+                <li>
+                    <strong class="font-medium text-gray-800">로그인 및 저장소 생성:</strong> GitHub에 로그인한 후, 오른쪽 상단의 <span class="bg-gray-200 px-2 py-1 rounded-full text-sm font-mono">+</span> 버튼을 눌러 <strong class="font-medium text-gray-800">'New repository'</strong>를 선택하세요.
+                </li>
+                <li>
+                    <strong class="font-medium text-gray-800">정보 입력:</strong> 저장소 이름을 원하는 대로 정하고, <strong class="font-medium text-gray-800">'Public'</strong>으로 설정한 뒤 <strong class="font-medium text-gray-800">'Create repository'</strong>를 클릭해 저장소를 완성하세요.
+                </li>
+            </ol>
+        </section>
+        
+        <hr class="border-gray-300 my-10">
+        
+        <section>
+            <h2 class="text-2xl md:text-3xl font-semibold text-sky-700 mb-4">3. GitHub Pages로 배포하기 ✅</h2>
+            <p class="text-gray-600 mb-4 leading-relaxed">
+                이제 저장한 <code class="bg-gray-200 text-sm p-1 rounded">index.html</code> 파일을 GitHub에 업로드하고 웹사이트로 만듭니다.
+            </p>
+            <ol class="list-decimal list-inside space-y-3 pl-4 text-gray-700">
+                <li>
+                    <strong class="font-medium text-gray-800">파일 업로드:</strong> 새로 만든 저장소 페이지에서 <strong class="font-medium text-gray-800">'Add file'</strong>을 클릭하고 <strong class="font-medium text-gray-800">'Upload files'</strong>를 선택하세요.
+                </li>
+                <li>
+                    <strong class="font-medium text-gray-800">index.html 업로드:</strong> 1단계에서 저장한 <code class="bg-gray-200 text-sm p-1 rounded">index.html</code> 파일을 드래그하여 업로드하세요.
+                </li>
+                <li>
+                    <strong class="font-medium text-gray-800">Pages 활성화:</strong> 저장소의 <strong class="font-medium text-gray-800">'Settings'</strong> 탭으로 이동한 후, 왼쪽 메뉴에서 <strong class="font-medium text-gray-800">'Pages'</strong>를 클릭하세요. 
+                </li>
+                <li>
+                    <strong class="font-medium text-gray-800">소스 선택:</strong> 'Branch' 메뉴에서 <code class="bg-gray-200 text-sm p-1 rounded">main</code> 브랜치를 선택하고 <code class="bg-gray-200 text-sm p-1 rounded">/(root)</code> 경로를 확인한 뒤 <strong class="font-medium text-gray-800">'Save'</strong>를 눌러주세요.
+                </li>
+            </ol>
+            <p class="mt-6 text-gray-600 leading-relaxed rounded-lg border-2 border-dashed border-gray-300 p-4">
+                잠시 후 페이지가 새로고침되면, <strong class="font-medium text-gray-800">"Your site is published at https://..."</strong>와 같은 주소가 나타날 거예요. 이 주소를 통해 웹 앱을 전 세계 어디서든 볼 수 있습니다.
+            </p>
+        </section>
+    </div>
+</body>
+</html>
